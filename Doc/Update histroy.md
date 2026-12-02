@@ -1,3 +1,8 @@
+## V2026.12.02
+- fix crash bug
+- new iOS SDK
+
+
 ## V2026.09.22
 - adaptation for iOS 27 
 
